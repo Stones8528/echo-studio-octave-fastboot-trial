@@ -44,7 +44,7 @@ Every `probe`, `install`, and `verify` run saves a separate UTC timestamped log 
 
 - **[bboe](https://github.com/bboe)** — the locked-fastboot MEMS entrypoint.
 - **Saint** — the partition reader used to inspect and back up the target.
-- **[Keystones](https://github.com/Stones8528)** — final OCTAVE assembly, installer integration, and successful device result.
+- **[Stones](https://github.com/Stones8528)** — final OCTAVE assembly, installer integration, and successful device result.
 - **[amonet-koboreru](https://github.com/R0rt1z2/amonet-koboreru)** — the original preloader exploit by Roger Ortiz and Ben Grisdale (MIT).
 - **[kaeru](https://github.com/R0rt1z2/kaeru)** — the original LK payload by KAERU Labs, S.L.: Roger Ortiz, Mateo De la Hoz, and Shomy (AGPL-3.0-or-later).
 
