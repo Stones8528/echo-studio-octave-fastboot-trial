@@ -1,4 +1,4 @@
-# Echo Studio OCTAVE fastboot trial
+# Echo Studio OCTAVE fastboot unlock
 
 > [!CAUTION]
 > **IN TESTING — one OCTAVE test unit completed the v0.1.1 install and answered Kaeru fastboot with `unlock_status: true`.** Normal OS boot and compatibility with other units remain unverified. Run the probe and review all matches before installing.
