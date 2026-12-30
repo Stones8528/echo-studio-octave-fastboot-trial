@@ -39,3 +39,12 @@ Every `probe`, `install`, and `verify` run saves a separate UTC timestamped log 
 - The test unit's backed-up active `lk_a` exactly matches the stock 2023 OCTAVE LK image.
 - One test unit completed a live v0.1.1 install: all target writes passed readback, and `verify` reported Kaeru v2.0.0, `unlock_status: true`, and the 2021 preloader.
 - BOOT1 was backed up and remained unchanged. This result verifies unlocked fastboot on that unit; normal OS boot has not been tested.
+
+## Credits
+
+- **[bboe](https://github.com/bboe)** — the locked-fastboot MEMS entrypoint.
+- **Saint** — the partition reader used to inspect and back up the target.
+- **[David Watters](https://github.com/davidwatters)** — final OCTAVE assembly, installer integration, and successful device result.
+- **[amonet-koboreru](https://github.com/R0rt1z2/amonet-koboreru)** — the original preloader exploit by Roger Ortiz and Ben Grisdale (MIT).
+- **[kaeru](https://github.com/R0rt1z2/kaeru)** — the original LK payload by KAERU Labs, S.L.: Roger Ortiz, Mateo De la Hoz, and Shomy (AGPL-3.0-or-later).
+
