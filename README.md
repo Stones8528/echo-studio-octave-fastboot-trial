@@ -27,6 +27,12 @@ python3 octave_install.py verify
 
 **Install writes eMMC.** A failure after partial boot-chain writes may require chip-off recovery. Keep the unit's original full backup and the installer-created backup directory. Flash readback alone is not proof of an unlocked bootloader; `verify` must report Kaeru and `unlock_status: true` from the live device.
 
+## Run logs
+
+Every `probe`, `install`, and `verify` run saves a separate UTC timestamped log in `./octave-logs/`. The log records the full console output, checks, writes, errors, and final `RUN_END status=PASS` or `RUN_END status=FAIL`. The terminal shows green checks and red crosses when it supports color. Use `--log-dir ./my-logs` after the subcommand to choose another directory.
+
+
+
 ## Current status
 
 - Installer archive, included image hashes, slot-B patch, and write/readback flow passed offline checks against the test-unit dump.
