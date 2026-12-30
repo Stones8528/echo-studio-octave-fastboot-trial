@@ -5,7 +5,7 @@
 
 This project packages an experimental locked-fastboot entrypoint and a prebuilt 2021 preloader / Koboreru / Kaeru fastboot-first chain for one Echo Studio (OCTAVE) test unit. The installer checks shared boot images against the supplied backup, saves the live unit’s BOOT1 identity and every region it may change, tests a reversible cache write, then writes and reads back the boot-chain regions with BOOT0 last. It does not write BOOT1/IDME or RPMB.
 
-**Only the installer ZIP is published here. No full eMMC dump or device backup is included.** Download it from [Releases](https://github.com/davidwatters/echo-studio-octave-fastboot-trial/releases). Its own README has the exact target hashes, write order, and recovery notes.
+**Only the installer ZIP is published here. No full eMMC dump or device backup is included.** Download it from [Releases](https://github.com/Stones8528/echo-studio-octave-fastboot-trial/releases). Its own README has the exact target hashes, write order, and recovery notes.
 
 ## Test sequence
 
@@ -44,7 +44,7 @@ Every `probe`, `install`, and `verify` run saves a separate UTC timestamped log 
 
 - **[bboe](https://github.com/bboe)** — the locked-fastboot MEMS entrypoint.
 - **Saint** — the partition reader used to inspect and back up the target.
-- **Keystones** — final OCTAVE assembly, installer integration, and successful device result.
+- **[Keystones](https://github.com/Stones8528)** — final OCTAVE assembly, installer integration, and successful device result.
 - **[amonet-koboreru](https://github.com/R0rt1z2/amonet-koboreru)** — the original preloader exploit by Roger Ortiz and Ben Grisdale (MIT).
 - **[kaeru](https://github.com/R0rt1z2/kaeru)** — the original LK payload by KAERU Labs, S.L.: Roger Ortiz, Mateo De la Hoz, and Shomy (AGPL-3.0-or-later).
 
